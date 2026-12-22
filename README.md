@@ -28,19 +28,18 @@ I'm Seungjae Lim, a Ph.D. student in the [CASYS Lab](https://casyslab.kaist.ac.k
 
 ### Education
 
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-Ph.D. Student, School of Computing · Aug 2026 – Present  
-Research topic: Efficient and Scalable LLM Serving Systems  
-Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+**Ph.D. Student, School of Computing, KAIST** · Aug 2026 – Present  
+Advisor: [Youngjin Kwon](https://sites.google.com/view/yjkwon/home)  
+Research topic: Efficient and Scalable LLM Serving Systems
 
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-M.S. in School of Computing · Sep 2024 – Aug 2026 · GPA: 4.1 / 4.3  
+**M.S., School of Computing, KAIST** · Sep 2024 – Aug 2026  
+Advisor: [Youngjin Kwon](https://sites.google.com/view/yjkwon/home)  
 Thesis: *Multi-Agent Disaggregation for Serving Mixture-of-Experts LLMs*  
-Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+GPA 4.1 / 4.3
 
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-B.S. in School of Computing, Minor in Electrical Engineering · Mar 2019 – Aug 2024  
-GPA: 3.91 / 4.3 (major), 3.68 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
+**B.S., School of Computing, KAIST** · Mar 2019 – Aug 2024  
+Minor in Electrical Engineering  
+GPA 3.91 / 4.3 (major), 3.68 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
 
 ---
 
