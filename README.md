@@ -3,63 +3,49 @@
 # Seungjae Lim
 
 <p align="center">
-  
+  <a href="https://seungjaelim.github.io/">
+    <img src="https://img.shields.io/badge/Homepage-1E40AF?style=flat-square&logo=googlechrome&logoColor=white"/>
+  </a>&nbsp;
   <a href="mailto:sjlim@casys.kaist.ac.kr">
     <img src="https://img.shields.io/badge/sjlim@casys.kaist.ac.kr-D14836?style=flat-square&logo=gmail&logoColor=white"/>
   </a>&nbsp;
   <a href="https://github.com/SeungjaeLim/Curriculum-Vitae/blob/main/CV.pdf">
-    <img src="https://img.shields.io/badge/CV-4B0082?style=flat-square&logo=readdotcv&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CV-334155?style=flat-square&logo=readdotcv&logoColor=white"/>
   </a>&nbsp;
-  <a href="https://linkedin.com/in/seungjaelim">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=lerna&logoColor=white"/>
+  <a href="https://scholar.google.com/citations?user=JK6nHD4AAAAJ">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"/>
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/seungjaelim/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
 </p>
 
-I’m Seungjae Lim, a Ph.D. student in the CASYS Lab at KAIST, working on machine learning systems with a focus on efficient LLM serving. My research explores system-level optimizations for LLM-based multi-agent systems, including efficient inference, resource management, and serving-system design.
+I'm Seungjae Lim, a Ph.D. student in the [CASYS Lab](https://casyslab.kaist.ac.kr/) at KAIST, working at the intersection of machine learning systems research and engineering. My research interests lie in efficient and scalable machine learning systems for emerging AI workloads. I aim to build the systems foundation for next-generation AI applications by bridging model behavior, workload characteristics, and system design.
 
 </div>
 
 ---
 
-### 🏫 Education
+### Publications & Preprints
 
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-Ph.D. degree, Computer Science · Sep 2026 – Present  
-Research topic: **Efficient LLM Agent Serving Systems**  
-Advised by [Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+**AgSpec: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines**  
+Sumin Lee\*, Sukmin Cho\*, **Seungjae Lim**, Youngjin Kwon  
+**ICLR 2027** · International Conference on Learning Representations  
+[pdf](https://arxiv.org/pdf/2610.01108) · [arXiv](https://arxiv.org/abs/2610.01108)
 
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-Master's degree, Computer Science · Sep 2024 – Aug 2026  
-GPA: **4.1 / 4.3**  
-Master's Thesis: **Multi-Agent Disaggregation for Serving Mixture-of-Experts LLMs**  
-Advised by [Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
-
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-B.S., School of Computing  
-Minor in Electrical Engineering  
-Graduated as a Top 10 Leadership & Volunteer Honoree
-
-**Chungbuk Science High School**, South Korea  
-Early Graduation
-
-### 📚 Publications
-
-**AGSPEC: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines**  
-Sumin Lee, Sukmin Cho, **Seungjae Lim**, Youngjin Kwon  
-*arXiv Preprint*
-
-**TTServing: Efficiently Serving Large Language Models with Test-time Search for Inference-time Scaling**  
-Sukmin Cho, **Seungjae Lim**, Sangjin Choi, Hyunsu Ye, Wooseok Gwak, Youngjin Kwon  
-*Under Review*
-
-**COSPEC: Efficient LLM Serving with Colocated Speculative Decoding**  
-Sangjin Choi, Hyunjae Lee, **Seungjae Lim**, Sukmin Cho, Youngjin Kwon  
-*Under Review*
+**Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs**  
+Sukmin Cho, **Seungjae Lim**, Sangjin Choi, Hyunsu Ye, Wooseok Gwak, Sumin Lee, Youngjin Kwon  
+*arXiv Preprint, 2026*  
+[pdf](https://arxiv.org/pdf/2612.28028) · [arXiv](https://arxiv.org/abs/2612.28028)
 
 **BEAM: Joint Resource–Power Optimization for Energy-Efficient LLM Inference under SLO Constraints**  
 Hyunjae Lee, Sangjin Choi, **Seungjae Lim**, Youngjin Kwon  
 **MLSys 2026** · Ninth Annual Conference on Machine Learning and Systems  
-[pdf](TBD) · [abstract](TBD)
+[pdf](https://proceedings.mlsys.org/paper_files/paper/2026/file/eb3c42ddfa16d8421fdba13528107cc1-Paper-Conference.pdf) · [abstract](https://proceedings.mlsys.org/paper_files/paper/2026/hash/eb3c42ddfa16d8421fdba13528107cc1-Abstract-Conference.html) · [code](https://github.com/jlee335/BEAM-artifact)
+
+**COSPEC: Efficient LLM Serving with Colocated Speculative Decoding**  
+Sangjin Choi, Hyunjae Lee, **Seungjae Lim**, Sukmin Cho, Youngjin Kwon  
+*Under Review*
 
 **RAG-based Unanswerable Question Detection in Clinical Text-to-SQL**  
 Donghee Han, **Seungjae Lim**, Mun Yong Yi  
@@ -68,78 +54,66 @@ Donghee Han, **Seungjae Lim**, Mun Yong Yi
 
 **Leveraging LLM-Generated Schema Descriptions for Unanswerable Question Detection in Clinical Data**  
 Donghee Han\*, **Seungjae Lim\***, Daeyoung Roh, Sangryul Kim, Sehyun Kim, Mun Yong Yi  
-\*Equal contribution  
 **COLING 2025** · The 31st International Conference on Computational Linguistics  
 [pdf](https://aclanthology.org/2025.coling-main.706.pdf) · [abstract](https://aclanthology.org/2025.coling-main.706/)
 
+*\*Equal contribution*
 
-### 🍀 Work Experience
+---
 
-**[CASYS KAIST](https://casyslab.kaist.ac.kr/)**, South Korea  
-ML Systems Research Intern · Jun 2023 – Aug 2024  
-Worked on efficient LLM inference and serving systems.
+### Education
+
+**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
+Ph.D. Student, School of Computing · Aug 2026 – Present  
+Research topic: Efficient and Scalable LLM Serving Systems  
+Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+
+**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
+M.S. in School of Computing · Sep 2024 – Aug 2026 · GPA: 4.1 / 4.3  
+Thesis: *Multi-Agent Disaggregation for Serving Mixture-of-Experts LLMs*  
+Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+
+**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
+B.S. in School of Computing, Minor in Electrical Engineering · Mar 2019 – Aug 2024  
+GPA: 3.91 / 4.3 (major), 3.68 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
+
+---
+
+### Experience
+
+**[CASYS Lab, KAIST](https://casyslab.kaist.ac.kr/)**, South Korea  
+Research Intern · Jun 2023 – Aug 2024  
+Research on efficient LLM inference and serving systems.
 
 **[NAVER CLOVA](https://navercorp.com)**, South Korea  
 ML Engineering Intern · Aug 2022 – Feb 2023  
-Built delivery-time prediction models and an AutoML forecasting pipeline for time-series data.
+Improved delivery simulator with GNNs and embedding techniques; participated in AutoForecast (automated time-series forecasting).
 
-### 🏆 Awards
+**KAIST**, South Korea  
+Teaching Assistant, CS30300 Operating Systems and Lab · Fall 2026  
+Teaching Assistant, CS206 Data Structure · Fall 2021
 
-**Top Excellence Award (1st Place) 🥇** · *Ewha × KAIST C-TECH Sprint*, 2026  
-Developed an XAI-based solar power forecasting system for the renewable-energy generation forecasting incentive program.
+**[NAEK YEHS](https://www.naekyehs.org/)**, South Korea  
+Member · Jan 2023 – Present  
+Young Engineers Honor Society, National Academy of Engineering of Korea.
 
-**Leadership & Volunteer Excellence Award 🥇** · 2025  
-**KAIST President's Award** · Top 10 among all 2024–2025 graduates for exceptional leadership and volunteer work.
+**Mad Camp** (KAIST × Krafton), South Korea  
+Winter 2021  
+Completed 4 full-stack web and mobile projects using Android Studio, React, Express, and MySQL.
 
-**Excellence Award (2nd Place) 🥈** · *Elice AI Hellothon*, 2024  
-Caregiver cognitive-activity lesson guide creator & elderly interactive AI drawing diary service · **[SAEM·SAM](https://github.com/SeungjaeLim/SaemSam)**
+---
 
-**Grand Prize (1st Place) 🥇** · *SPARCS Science Hackathon*, 2024  
-Daejeon Mayor's Award · Web-based XR labs for all types of experiments · **[ALLeX](https://github.com/SeungjaeLim/ALLeX)**
+### Honors & Awards
 
-**Grand Prize (1st Place) 🥇** · *Social Problem-Solving Volunteer Showcase*, 2024  
-Gyeonggi-do Governor's Award · Generative volunteer reward system · **[GreenThread](https://github.com/SeungjaeLim/GreenThread)**
-
-**Gold Prize (1st Place) 🥇** · *ICISTS Hackafair*, 2024  
-**[GenEraser](https://github.com/SeungjaeLim/GenEraser)** · Customizable profanity-filtering B2B service with RAG
-
-**Best Prize (1st Place) 🥇** · *Social Problem-Solving Volunteer Idea Hackathon*, 2024  
-Generative volunteer reward system for creating customizable characters · **[GreenThread](https://github.com/SeungjaeLim/GreenThread)**
-
-**Best Prize (3rd Place) 🥉** · *K-Data Science Hackathon*, 2024  
-Fine-tuned & served distortion-free LLM with RAG on Korean history · **[K-Hyunmoo GPT](https://github.com/SeungjaeLim/K-HyunmooGPT)**
-
-**Top 10 (Finalist) 🏅** · *Elice Generative AI Edu Hackathon*, 2023  
-**[AI Oneul](https://github.com/SeungjaeLim/AIOneul-LLMEngine)** · Literacy-promotion app using generative AI with few-shot CoT prompting
-
-**Silver Prize (2nd Place) 🥈** · *KAIST-POSTECH-UNIST Data Science Contest*, 2023  
-ECMiner Award · Business-owner prediction & pop-up / survey ad planning with Hana 1Q usage data
-
-**Best Prize (1st Place) 🥇** · *Social Problem-Solving Volunteer Idea Hackathon*, 2023  
-Real-estate listing & brokerage recommendation app for single female-headed households · Homey
-
-**Grand Prize (1st Place) 🥇** · *Korean Donation for Education Idea Contest*, 2023  
-Minister of Science and ICT Award · Dynamic coding-based fairy-tale platform for English education
-
-<!--
-
-### 🐣 Other Experience
-
-| Event | Period | Experience |
-| --- | --- | --- |
-| [CASYS KAIST](https://casyslab.kaist.ac.kr/) | 2021.06 ~ 2021.08 | Research Student in ML Security |
-| [OSLab KAIST](https://oslab.kaist.ac.kr/) | 2021.09 ~ 2021.12 | Research Student in OS |
-| [MLML KAIST](https://mlml.kaist.ac.kr/) | 2022.06 ~ 2022.08 | Research Student in AutoML |
-| [Mad Camp](https://madcamp.io/) | 2021.12 ~ 2022.01 | Developer |
-| [NAEK YEHS](https://www.yehs.or.kr/) | 2023.01 ~ | Member |
-
-### ✏️ Tech Stack
-
-**Confident**
-<br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=C&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3766AB?style=flat-square&logo=Python&logoColor=white"/>
-
--->
+- **Ewha × KAIST C-TECH Sprint 2026**, Top Excellence Award (1st Place) (2026) — XAI-based solar forecasting system for renewable energy incentives *(Ewha Startup Support Foundation & KAIST GSGG)*
+- **KAIST Leadership & Volunteer Excellence Award** (2019 – 2024) — Top 10 among all 2024–2025 graduates, 175 hours *(KAIST President's Award)*
+- **Elice AI Hellothon**, Excellence Award (2nd Place) (2024) — Caregiver cognitive-activity lesson guide & elderly AI drawing diary *(Elice Award)* · [SAEM·SAM](https://github.com/SeungjaeLim/SaemSam)
+- **SPARCS Science Hackathon**, Grand Prize (1st Place) (2024) — Web-based XR labs *(Daejeon Mayor's Award)* · [ALLeX](https://github.com/SeungjaeLim/ALLeX)
+- **Social Problem-Solving Volunteer Showcase**, Grand Prize (1st Place) (2024) — Generative volunteer reward system *(Gyeonggi-do Governor's Award)* · [GreenThread](https://github.com/SeungjaeLim/GreenThread)
+- **ICISTS Hackafair**, Gold Prize (1st Place) (2024) — RAG-based profanity-filtering B2B platform *(KAIST President's Award)* · [GenEraser](https://github.com/SeungjaeLim/GenEraser)
+- **Social Problem-Solving Idea Hackathon**, Best Prize (1st Place) (2024) — Generative volunteer reward system · [GreenThread](https://github.com/SeungjaeLim/GreenThread)
+- **K-Data Science Hackathon**, Best Prize (3rd Place) (2023) — Distortion-free K-LLM with RAG on Korean history *(NRF of Korea Chairman's Award)* · [K-Hyunmoo GPT](https://github.com/SeungjaeLim/K-HyunmooGPT)
+- **Elice AI Edu Hackathon**, Top 10 (2023) — Literacy-promotion app with Chain-of-Thought · [AI Oneul](https://github.com/SeungjaeLim/AIOneul-LLMEngine)
+- **KAIST-POSTECH-UNIST Data Science Contest**, Silver Prize (2nd Place) (2023) — Business-owner prediction & ad planning with Hana 1Q data *(ECMiner Award)*
+- **Social Problem-Solving Volunteer Hackathon**, Best Prize (1st Place) (2023) — Real-estate listing & brokerage recommendation app for single female-headed households
+- **Korea Donation for Education Idea Contest**, Grand Prize (1st Place) (2021) — Dynamic coding-based fairy-tale platform for English education *(Minister of Science and ICT Award)*
