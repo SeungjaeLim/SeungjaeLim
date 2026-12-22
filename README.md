@@ -20,13 +20,43 @@
   </a>
 </p>
 
-I'm Seungjae Lim, a Ph.D. student in the [CASYS Lab](https://casyslab.kaist.ac.kr/) at KAIST, working at the intersection of machine learning systems research and engineering. My research interests lie in efficient and scalable machine learning systems for emerging AI workloads. I aim to build the systems foundation for next-generation AI applications by bridging model behavior, workload characteristics, and system design.
+I'm Seungjae Lim, a Ph.D. student in the [CASYS Lab](https://casyslab.kaist.ac.kr/) at KAIST, working at the intersection of machine learning systems research and engineering. My research interests lie in efficient and scalable machine learning systems for emerging AI workloads.
 
 </div>
 
 ---
 
-### Publications & Preprints
+### Education
+
+**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
+Ph.D. Student, School of Computing · Aug 2026 – Present  
+Research topic: Efficient and Scalable LLM Serving Systems  
+Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+
+**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
+M.S. in School of Computing · Sep 2024 – Aug 2026 · GPA: 4.1 / 4.3  
+Thesis: *Multi-Agent Disaggregation for Serving Mixture-of-Experts LLMs*  
+Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
+
+**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
+B.S. in School of Computing, Minor in Electrical Engineering · Mar 2019 – Aug 2024  
+GPA: 3.91 / 4.3 (major), 3.68 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
+
+---
+
+### Work Experience
+
+**[CASYS Lab, KAIST](https://casyslab.kaist.ac.kr/)**, South Korea  
+Research Intern · Jun 2023 – Aug 2024  
+Research on efficient LLM inference and serving systems.
+
+**[NAVER CLOVA](https://navercorp.com)**, South Korea  
+ML Engineering Intern · Aug 2022 – Feb 2023  
+Improved delivery simulator with GNNs and embedding techniques; participated in AutoForecast (automated time-series forecasting).
+
+---
+
+### Publications
 
 **AgSpec: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines**  
 Sumin Lee\*, Sukmin Cho\*, **Seungjae Lim**, Youngjin Kwon  
@@ -61,33 +91,7 @@ Donghee Han\*, **Seungjae Lim\***, Daeyoung Roh, Sangryul Kim, Sehyun Kim, Mun Y
 
 ---
 
-### Education
-
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-Ph.D. Student, School of Computing · Aug 2026 – Present  
-Research topic: Efficient and Scalable LLM Serving Systems  
-Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
-
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-M.S. in School of Computing · Sep 2024 – Aug 2026 · GPA: 4.1 / 4.3  
-Thesis: *Multi-Agent Disaggregation for Serving Mixture-of-Experts LLMs*  
-Advisor: [Prof. Youngjin Kwon](https://sites.google.com/view/yjkwon/home)
-
-**Korea Advanced Institute of Science and Technology (KAIST)**, South Korea  
-B.S. in School of Computing, Minor in Electrical Engineering · Mar 2019 – Aug 2024  
-GPA: 3.91 / 4.3 (major), 3.68 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
-
----
-
 ### Experience
-
-**[CASYS Lab, KAIST](https://casyslab.kaist.ac.kr/)**, South Korea  
-Research Intern · Jun 2023 – Aug 2024  
-Research on efficient LLM inference and serving systems.
-
-**[NAVER CLOVA](https://navercorp.com)**, South Korea  
-ML Engineering Intern · Aug 2022 – Feb 2023  
-Improved delivery simulator with GNNs and embedding techniques; participated in AutoForecast (automated time-series forecasting).
 
 **KAIST**, South Korea  
 Teaching Assistant, CS30300 Operating Systems and Lab · Fall 2026  
