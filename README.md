@@ -39,7 +39,7 @@ GPA 4.1 / 4.3
 
 **B.S., School of Computing, KAIST** · Mar 2019 – Aug 2024  
 Minor in Electrical Engineering  
-GPA 3.91 / 4.3 (major), 3.68 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
+GPA 3.9 / 4.3 (major), 3.7 / 4.3 (cumulative) · Top 10 Leadership & Volunteer Honoree
 
 ---
 
