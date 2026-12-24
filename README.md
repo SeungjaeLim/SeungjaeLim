@@ -30,7 +30,8 @@ I'm Seungjae Lim, a Ph.D. student in the [CASYS Lab](https://casyslab.kaist.ac.k
 
 **Ph.D. Student, School of Computing, KAIST** · Aug 2026 – Present  
 Advisor: [Youngjin Kwon](https://sites.google.com/view/yjkwon/home)  
-Research topic: Efficient and Scalable LLM Serving Systems
+Research topic: Efficient and Scalable LLM Serving Systems  
+GPA 4.3 / 4.3
 
 **M.S., School of Computing, KAIST** · Sep 2024 – Aug 2026  
 Advisor: [Youngjin Kwon](https://sites.google.com/view/yjkwon/home)  
